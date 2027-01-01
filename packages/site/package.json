@@ -13,8 +13,8 @@
     "@pinprompt/kit": "workspace:*",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "marked": "^18.4.1",
-    "playwright-core": "^1.66.0",
+    "marked": "^18.4.5",
+    "playwright-core": "^1.66.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   }
